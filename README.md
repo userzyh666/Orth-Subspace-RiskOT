@@ -1,12 +1,5 @@
 # Orth-Subspace-RiskOT
 
-Official reference implementation for the IEEE Open Journal of the Industrial Electronics Society (IEEE OJIES) manuscript:
-
-> **Orthogonal Subspace Risk-Certified Optimal Transport for Safe Test-Time Adaptation in Industrial Visual Inspection**  
-> Yehui Zheng, Jiaming Gu, Li Yuxiang, Shu Gong\*, and Gao Tianjian  
-> \*Corresponding author: Shu Gong (`gongshu@gdust.edu.cn`)
-
----
 
 ## 1. Overview
 
